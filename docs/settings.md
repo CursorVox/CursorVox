@@ -97,4 +97,4 @@
 
 [Установка и лицензии](installation.md) · [Решение частых проблем](help.md)
 
-[Вернуться к оглавлению](../README.md)
+[Вернуться к оглавлению](../README.md) · [Вопросы, ошибки и предложения в Issues](https://github.com/CursorVox/CursorVox/issues)
