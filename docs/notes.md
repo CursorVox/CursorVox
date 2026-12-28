@@ -56,4 +56,6 @@ CursorVox запоминает выбранную заметку в момент
 
 [Запись встречи](meetings.md) · [Подключение ассистента](assistant.md) · [Горячие клавиши](settings.md#горячие-клавиши)
 
-[Вернуться к оглавлению](../README.md) · [Вопросы, ошибки и предложения в Issues](https://github.com/CursorVox/CursorVox/issues)
+[Пример голосового списка](examples.md#собрать-идеи-в-одну-заметку) · [Передача текста модели](privacy.md)
+
+[Вернуться к оглавлению](../README.md) · [Поддержка](https://cursorvox.ru/support)
